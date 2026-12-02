@@ -10,4 +10,4 @@ wheels/
 .venv
 
 #Input files
-puzzle_*/input.txt
+day_*/input.txt
